@@ -48,6 +48,7 @@ print("The country split $split_countryname ");
 
 fibonacciSeries();
 studentInfo();
+CrudOperation();
 
 
 }
@@ -129,3 +130,28 @@ void studentInfo() {
     }
   }
 }
+
+
+//Perform Crud Operation
+
+void CrudOperation() {
+
+  List<String> employeename = [];
+
+  employeename.add("Nimish Mothghare");
+
+  print(employeename);
+  
+  employeename.add("Jaykishan Tandel");
+
+  print(employeename);
+
+  employeename.removeAt(0);
+
+  print(employeename);
+
+  employeename[0] = "Umesh Sharma";
+
+  print(employeename);
+}
+
