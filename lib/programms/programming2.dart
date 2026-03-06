@@ -8,6 +8,7 @@ void main() {
 
   Samewords();
   CheckingCharacter();
+  Removingwhitespaces();
 }
 
 
@@ -86,5 +87,12 @@ void CheckingCharacter() {
 
 void Removingwhitespaces() {
   var name = "Nimish Sharad Mothghare";
+
+  for (var nm in name.split('')) {
+
+    if (nm != " ") {
+      print(nm);
+    }
+  }
 }
 
